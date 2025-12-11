@@ -1,0 +1,52 @@
+body {
+  background-color: rgb(162, 232, 255);
+  font-family: 'Courier New', Courier, monospace;
+  color: grey;
+  font-size: 20px;
+  line-height: normal;
+  text-align: center;
+}
+
+h1 {
+  font-size: 30px;
+  line-height: normal;
+}
+
+h2 {
+  font-size: 25px;
+  line-height: normal;
+}
+
+img {
+    height: 300px;
+}
+
+.box {
+  margin: 10px auto;
+  padding: 20px;
+
+  max-width: 600px;   /* Agora tem limite, mas pode expandir */
+  width: 90%;         /* Responsivo: ocupa 90% da tela */
+
+  border: solid;
+  border-radius: 20px;
+  box-shadow: 5px 5px 10px rgb(119, 180, 201);
+}
+
+ul {
+  list-style: none;      /* tira as bolinhas */
+  padding: 0;
+  margin: 0;
+
+  display: flex;         /* transforma em flex container */
+  flex-wrap: wrap;       /* permite quebrar linha */
+  justify-content: center; /* alinha no centro */
+  gap: 10px;             /* espaço entre os itens */
+}
+
+li {
+  padding: 5px 20px;
+  border: solid lightcoral;
+  border-radius: 5px;
+  box-shadow: 2px 2px 5px lightcoral;
+}
